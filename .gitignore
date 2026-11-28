@@ -43,6 +43,7 @@ publish/
 *.pubxml
 !Properties/PublishProfiles/*.pubxml
 PublishScripts/
+Installer/Output/
 
 # Code analysis and tooling
 _ReSharper*/
