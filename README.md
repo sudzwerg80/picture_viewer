@@ -90,3 +90,12 @@ See [CHANGELOG.md](CHANGELOG.md) for implemented features and fixes.
 
 This project uses the Windows App SDK and WinUI 3. See [AGENTS.md](AGENTS.md) for the
 recommended WinApp CLI development and UI-testing workflow.
+
+## License
+
+The project code is available under the [MIT License](LICENSE). Third-party
+components retain their own licenses; see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Security reporting and release-signing guidance are documented in
+[SECURITY.md](SECURITY.md).
